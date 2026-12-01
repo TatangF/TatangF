@@ -1,7 +1,7 @@
 # Tatang F.
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:1E1B4B,100:312E81&height=180&section=header&text=Tatang%20F.&fontSize=42&fontColor=E5E7EB&desc=AI%20Engineer%20%C2%B7%20Agentic%20AI%20%C2%B7%20LLMOps%20%C2%B7%20Cloud%20Security&descSize=16&descAlign=center&descAlignY=68" alt="Tatang F. — AI Engineer, Agentic AI, LLMOps et Cloud Security" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:1E1B4B,100:312E81&height=180&section=header&text=Tatang%20F.&fontSize=42&fontColor=E5E7EB&desc=AI%20Engineer%20%C2%B7%20Agentic%20AI%20%C2%B7%20LLMOps%20%C2%B7%20Cloud%20Security&descSize=16&descAlign=center&descAlignY=68" alt="Tatang F.  AI Engineer, Agentic AI, LLMOps et Cloud Security" />
 
 <br>
 
@@ -34,6 +34,8 @@
 ![Agile](https://img.shields.io/badge/Agile-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
 </div>
+
+
 ## AI Engineer Architecte Systèmes Agentiques & LLMOps
 
 Je conçois des systèmes d’IA générative pensés pour fonctionner en conditions réelles : avec des contraintes de fiabilité, de sécurité, de coût, de latence et de maintenance.
