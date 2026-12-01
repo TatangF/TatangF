@@ -1,226 +1,182 @@
-<div align="center">
-
 # Tatang F.
 
-### AI Engineer · Architecte Systèmes Agentiques & LLMOps
+## AI Engineer · Architecte Systèmes Agentiques & LLMOps
 
-**IA générative fiable en production · Agents IA & MCP · Software Engineering rigoureux**
+Je conçois des systèmes d’IA générative pensés pour fonctionner en conditions réelles : avec des contraintes de fiabilité, de sécurité, de coût, de latence et de maintenance.
 
-[![GitHub](https://img.shields.io/badge/GitHub-TatangF-181717?style=flat-square&logo=github)](https://github.com/TatangF)
-[![Website](https://img.shields.io/badge/PROF__MathsCPGE__AI-Live-6C5CE7?style=flat-square&logo=googlechrome)](https://www.profmathscpge-ai.fr/)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)](https://aws.amazon.com/)
+Mon travail ne s’arrête pas à l’appel d’un modèle. Je m’intéresse à l’architecture autour du modèle : orchestration des agents, accès aux outils, gestion du contexte, récupération documentaire, résilience multi-fournisseurs, observabilité et sécurité.
 
-</div>
+Je construis actuellement des agents IA appliqués à l’analyse des logs d’audit AWS CloudTrail, avec une attention particulière portée à la sécurité des agents, aux permissions et à l’exploitation des signaux d’audit.
 
 ---
 
-## 🎯 En bref
+## Ce que je fais
 
-Je conçois des architectures d’**IA générative prêtes pour la production** : résilientes, observables et sécurisées. Mon travail porte sur l’orchestration d’agents, le protocole **MCP**, les pipelines **RAG**, le **LLMOps** et la sécurité des applications IA.
+Je travaille sur des systèmes où l’IA doit produire une action utile, traçable et contrôlable.
 
-| | |
-|---|---|
-| **Rôles visés** | AI Engineer · Generative AI Engineer · Agentic AI Engineer · LLMOps |
-| **Cœur d’expertise** | Systèmes agentiques multi-LLM · MCP · RAG · LLMOps · AI Security |
-| **Socle technique** | Python · Node.js / TypeScript · APIs · Cloud · Bases vectorielles |
-| **Mission en cours** | Agents IA autonomes pour l’analyse des logs d’audit AWS CloudTrail |
+Concrètement, cela comprend :
 
-> *Passer du PoC à la production dépend moins de la puissance du modèle que de la rigueur de l’architecture : gouvernance des données, gestion du contexte, résilience du routage, observabilité et sécurité by design.*
-
----
-
-## 👤 About Me
-
-Je conçois des systèmes d’intelligence artificielle qui ne se limitent pas à appeler un modèle : je travaille sur l’architecture complète qui rend une application IA utilisable, fiable et maintenable en production.
-
-Mes centres d’intérêt principaux sont les **architectures agentiques**, l’**intégration d’outils via MCP**, les systèmes **RAG**, la résilience multi-fournisseurs LLM et la **sécurité des applications IA**. J’accorde une attention particulière aux limites des modèles de langage : mauvaise récupération de contexte, hallucinations, injection de prompt, permissions excessives et décisions agentiques non contrôlées.
-
-Je combine une approche de **software engineering** — architecture, tests, API, automatisation et observabilité — avec une pratique croissante de la **cloud security** appliquée aux systèmes IA.
+- Concevoir des architectures LLM capables de continuer à fonctionner lorsqu’un fournisseur rencontre une erreur, une limite de quota ou une indisponibilité.
+- Mettre en place des agents qui utilisent des outils métiers de manière structurée, notamment via MCP et Function Calling.
+- Construire des pipelines RAG : ingestion documentaire, segmentation, embeddings, recherche vectorielle et génération augmentée.
+- Sécuriser les applications IA : gestion des permissions, protection des secrets, limitation des surfaces d’attaque et validation humaine des actions sensibles.
+- Industrialiser les systèmes : APIs, streaming, tests, logs structurés, CI/CD et observabilité.
+- Analyser les limites des modèles : mauvaise récupération de contexte, hallucinations, prompt injection, décisions agentiques instables et dépendance excessive aux outils.
 
 ---
 
-## 🧠 Core Expertise
+## Projets
 
-### 🤖 Generative AI & Agentic AI
+### PROF_MathsCPGE AI — Tutorat IA en production
 
-- Conception d’architectures LLM orientées production : routage multi-fournisseurs, fallback, streaming et gestion des erreurs.
-- Orchestration d’agents orientés objectifs et architectures multi-agents.
-- Intégration d’outils métiers via **Function Calling** et **Model Context Protocol (MCP)**.
-- Conception de boucles agentiques **Plan – Action – Observation**, avec conditions d’arrêt et prévention des boucles infinies.
-- Compréhension des transformers, du mécanisme d’auto-attention et des contraintes de fenêtre de contexte.
+[profmathscpge-ai.fr](https://www.profmathscpge-ai.fr/)
 
-### 🔎 RAG & Knowledge Systems
+PROF_MathsCPGE AI est une plateforme de tutorat en mathématiques destinée aux élèves du collège jusqu’aux classes préparatoires. J’y travaille principalement sur la partie IA et l’architecture du produit.
 
-- Conception de pipelines RAG : ingestion, chunking, embeddings, recherche vectorielle et génération augmentée.
-- Utilisation de stratégies de récupération telles que **MMR** pour diversifier les contextes retenus.
-- Évaluation de la qualité de récupération et réduction des hallucinations.
-- Choix raisonné entre **prompting**, **RAG** et adaptation des poids du modèle (**fine-tuning / LoRA**) selon les contraintes métier, de données et de coût.
+Le système repose sur une architecture agentique : le modèle ne répond pas seulement à partir de son contexte, il peut également mobiliser des outils métiers selon le besoin de l’utilisateur.
 
-### 🛡️ AI Security & Application Security
+Les outils exposés au modèle couvrent notamment :
 
-- Analyse des risques de **prompt injection directe et indirecte**.
-- Conception d’agents avec sandboxing, isolation des environnements et principe du moindre privilège.
-- Validation humaine pour les opérations sensibles ou à fort impact.
-- Sécurisation des API, gestion des tokens, protection des clés, authentification et contrôle d’accès.
-- Attention portée aux webhooks, systèmes de paiement, fuites de secrets et surface d’attaque des intégrations externes.
+- La recherche d’exercices.
+- La consultation de la progression de l’élève.
+- L’obtention d’une correction.
+- La fourniture d’un indice sans donner directement la réponse.
 
-### 🏗️ Software & Systems Engineering
+L’architecture intègre une cascade multi-LLM entre Anthropic Claude, Groq avec Llama 3.3 70B et Google Gemini. En cas d’erreur de quota, de crédit ou d’indisponibilité, le système peut basculer vers un autre fournisseur afin de préserver la continuité du service.
 
-- Architecture logicielle : Clean Architecture, DDD, SOLID et architectures événementielles.
-- APIs REST fortement typées, streaming temps réel via SSE et intégrations externes.
-- Tests automatisés, CI/CD, conteneurisation, observabilité et industrialisation.
-- Conception de systèmes résilients : dégradation progressive, bascule de fournisseur et gestion des quotas.
+J’ai également travaillé sur le streaming SSE, le prompt caching Anthropic, l’optimisation du temps de première réponse, le suivi de la consommation de tokens et la journalisation des erreurs.
 
-### ☁️ Cloud, AIOps & Audit Monitoring
+La sécurité fait partie de la conception : authentification JWT, rate limiting, prompt système côté serveur et parcours conforme au RGPD.
 
-- Analyse des événements d’audit AWS CloudTrail comme socle d’observation de l’activité cloud.
-- Conception d’agents IA pour inspecter les événements, identifier des anomalies et faciliter le suivi des contrôles de conformité.
-- Approche **AIOps** : transformation de signaux opérationnels et de sécurité en analyses exploitables.
-- Suivi des exigences de conformité, notamment **SOC 2**, dans une logique d’amélioration continue.
+**Stack :** Node.js, Express, MongoDB Atlas, React Native / Expo, Stripe, SSE, Anthropic API, MCP.
 
 ---
 
-## 🛠️ Technical Stack
+### EnterpriseRAG-Ollama — Pipeline RAG local
+
+[EnterpriseRAG-Ollama](https://github.com/TatangF/EnterpriseRAG-Ollama)
+
+Ce projet est un pipeline RAG local et open source, conçu dans le prolongement de mon expérience sur PROF_MathsCPGE AI.
+
+L’objectif était de construire un système capable de répondre à partir de documents locaux, sans envoyer les données vers une infrastructure externe.
+
+Le pipeline utilise LangChain, les embeddings HuggingFace `all-MiniLM-L6-v2`, ChromaDB comme base vectorielle et Ollama avec `llama3.2:3b` comme modèle local.
+
+La récupération s’appuie sur une stratégie MMR, afin de privilégier des contextes à la fois pertinents et suffisamment diversifiés. Le projet comprend 18 tests automatisés avec pytest, couvrant notamment l’ingestion, le chunking, les embeddings et le retrieval.
+
+**Stack :** Python, LangChain, ChromaDB, Ollama, Pytest.
+
+---
+
+## Mission en cours
+
+### AI Engineering & Cloud Security — Autonomous Agents for AWS Audit Monitoring
+
+**Statut : en cours**
+
+Je travaille actuellement sur la conception d’agents IA autonomes et sécurisés appliqués à l’analyse des logs d’audit AWS CloudTrail.
+
+L’idée est de ne pas considérer les logs CloudTrail comme un simple stockage d’événements, mais comme une source d’information exploitable pour comprendre l’activité d’un environnement AWS, détecter des comportements inhabituels et faciliter le suivi de contrôles de sécurité.
+
+Le projet combine plusieurs dimensions :
+
+- Collecte et structuration des événements CloudTrail.
+- Configuration multi-région.
+- Protection et chiffrement des journaux.
+- Vérification de l’intégrité des fichiers de logs.
+- Contrôle des politiques d’accès aux buckets S3.
+- Analyse automatisée des événements d’audit par des agents spécialisés.
+- Identification d’anomalies et de dérives de sécurité.
+- Contribution au suivi des exigences de conformité, notamment SOC 2.
+
+L’objectif n’est pas de remplacer l’analyse humaine, mais de réduire le temps nécessaire pour parcourir, comprendre et prioriser des événements techniques. Les agents doivent rester limités dans leurs permissions, traçables dans leurs actions et soumis à une validation humaine lorsqu’une opération devient sensible.
+
+Ce projet est toujours en construction. Je ne présente pas la conformité SOC 2 comme acquise : il s’agit d’un axe de suivi et d’amélioration continue.
+
+**Stack :** AWS CloudTrail, S3 Audit Logging, IAM, S3 Bucket Policies, Agents IA, Function Calling, MCP, AIOps, AI Security, Agile.
+
+---
+
+## Approche technique
+
+### Agents et MCP
+
+Un agent utile n’est pas un modèle qui « discute ». C’est un système capable de choisir une action, l’exécuter dans un périmètre contrôlé, observer le résultat, puis décider de la suite.
+
+J’accorde une importance particulière à la boucle Plan – Action – Observation. Un agent doit savoir quand s’arrêter, quand demander une validation humaine et quand refuser une action qui dépasse son périmètre.
+
+MCP permet de standardiser l’accès d’un agent à des outils et à des sources de données. Cela ne remplace pas la sécurité : un outil exposé à un modèle doit rester soumis à des permissions explicites, une validation des entrées et une traçabilité des appels.
+
+### RAG et limites du RAG
+
+Le RAG permet de ancrer une réponse dans des documents ou des données disponibles, mais il ne garantit pas l’exactitude.
+
+Une mauvaise segmentation documentaire, un embedding peu pertinent ou une recherche vectorielle mal paramétrée peut produire un contexte incomplet. Le modèle peut alors donner une réponse fausse avec assurance.
+
+C’est pourquoi je considère le RAG comme un système d’ingénierie, pas comme une simple intégration de base vectorielle. La qualité du chunking, la stratégie de récupération, l’évaluation des résultats et la gestion des cas sans réponse sont aussi importantes que le choix du modèle.
+
+### Sécurité des agents
+
+Le prompt injection direct ou indirect est un risque central des systèmes agentiques. Un contenu malveillant peut tenter de détourner le comportement d’un agent, notamment lorsqu’il accède à des outils, des fichiers, des API ou des données externes.
+
+Un simple filtre ne suffit pas. Une architecture sécurisée combine plusieurs niveaux :
+
+- Le principe du moindre privilège.
+- Le sandboxing et l’isolation des environnements.
+- La validation des entrées et des sorties.
+- La limitation des outils accessibles.
+- La validation humaine pour les actions sensibles.
+- La protection des clés API, tokens et identifiants.
+- La surveillance des appels d’outils et des actions exécutées.
+
+### Sécurité web et API
+
+Je m’intéresse également au parcours complet d’une requête web : DNS, CDN, serveur, rendu navigateur, authentification, tokens, webhooks et systèmes de paiement.
+
+Cette vision permet de mieux comprendre où se trouvent les surfaces d’attaque : exposition d’API, fuite de secrets, mauvaise gestion des tokens, webhooks non vérifiés ou confiance excessive accordée au client.
+
+---
+
+## Stack technique
 
 | Domaine | Technologies et concepts |
 |---|---|
-| **Generative AI & LLMs** | `LLM` `Transformers` `Prompt Engineering` `Prompt Caching` `Anthropic API` `Groq` `Google Gemini` |
-| **Agentic AI & MCP** | `Function Calling` `MCP` `LangGraph` `CrewAI` `AutoGen` `Plan–Action–Observation` |
-| **RAG & Vector Search** | `RAG` `LangChain` `Embeddings` `ChromaDB` `MMR` `Ollama` |
-| **Fine-Tuning & Optimization** | `LoRA` `Fine-Tuning` `Model Evaluation` *(en apprentissage / exploration)* |
-| **AI Security** | `Prompt Injection Safety` `Sandboxing` `Least Privilege` `Human-in-the-loop` `API Security` |
-| **Software Engineering** | `Python` `TypeScript` `Node.js` `Express` `FastAPI` `REST APIs` `SSE` `Pytest` |
-| **Data & Cloud** | `MongoDB Atlas` `Docker` `Railway` `CI/CD` `Git` `Kubernetes` *(en apprentissage)* |
-| **AWS & Cloud Security** | `AWS CloudTrail` `S3 Audit Logging` `IAM` `S3 Bucket Policies` `AIOps` *(mission en cours)* |
-| **Méthodologie** | `Agile` `Architecture logicielle` `Observabilité` `Tests automatisés` |
+| **IA générative** | LLM, Transformers, Prompt Engineering, Prompt Caching, Anthropic API, Groq, Google Gemini |
+| **Agents & MCP** | Function Calling, MCP, LangGraph, CrewAI, AutoGen, Plan – Action – Observation |
+| **RAG** | LangChain, Embeddings, ChromaDB, MMR, Ollama |
+| **Optimisation modèle** | LoRA, Fine-Tuning, évaluation de modèles — en exploration |
+| **Sécurité IA** | Prompt Injection Safety, Sandboxing, Least Privilege, Human-in-the-loop, API Security |
+| **Software Engineering** | Python, TypeScript, Node.js, Express, FastAPI, REST APIs, SSE, Pytest |
+| **Cloud & Data** | MongoDB Atlas, Docker, Railway, CI/CD, Git, Kubernetes — en apprentissage |
+| **AWS & Audit** | CloudTrail, S3 Audit Logging, IAM, S3 Bucket Policies, AIOps — mission en cours |
+| **Méthodologie** | Agile, architecture logicielle, observabilité, tests automatisés |
 
 ---
 
-## 🚀 Featured Projects
+## Ce sur quoi je travaille
 
-### ∑ PROF_MathsCPGE AI — Tutorat intelligent et agentique
-
-[profmathscpge-ai.fr](https://www.profmathscpge-ai.fr/) · SaaS en production · petite équipe · centré sur la partie IA · code non open source
-
-Plateforme de tutorat en mathématiques, de la 6e aux classes préparatoires.
-
-- **Architecture agentique via MCP** : quatre outils métiers — `chercher_exercice`, `obtenir_progression`, `obtenir_correction` et `obtenir_indice`.
-- **Résilience multi-LLM** : cascade Anthropic Claude → Groq (Llama 3.3 70B) → Google Gemini, avec bascule automatique en cas d’erreur de quota ou de crédit.
-- **Optimisation LLMOps** : streaming SSE, Anthropic Prompt Caching et optimisation du *Time to First Token*.
-- **Sécurité** : prompt système côté serveur, authentification JWT, rate limiting et parcours conforme RGPD.
-- **Observabilité** : suivi du fournisseur actif, estimation de la consommation de tokens et logs d’erreurs structurés.
-
-`Node.js` `Express` `MongoDB Atlas` `React Native / Expo` `Stripe` `SSE` `Anthropic API` `MCP`
+- Architecture d’agents pour l’analyse des événements AWS CloudTrail.
+- Sécurisation des agents : permissions, isolation, traçabilité et validation humaine.
+- Industrialisation LLMOps : observabilité, résilience, coûts et qualité des réponses.
+- Approfondissement de Kubernetes et des architectures cloud-native.
+- Étude de LoRA et du fine-tuning, afin de mieux choisir entre prompting, RAG et adaptation de modèle.
 
 ---
 
-### 🔎 [EnterpriseRAG-Ollama](https://github.com/TatangF/EnterpriseRAG-Ollama) — Pipeline RAG local et open source
-
-Conçu dans le cadre de l’expérience PROF_MathsCPGE AI.
-
-- **Pipeline RAG** : LangChain, embeddings HuggingFace (`all-MiniLM-L6-v2`), stockage vectoriel ChromaDB et LLM local via Ollama (`llama3.2:3b`).
-- **Retrieval** : stratégie MMR (*Maximal Marginal Relevance*) pour diversifier les contextes récupérés, avec prompt en français.
-- **Qualité** : 18 tests automatisés `pytest` couvrant l’ingestion, le chunking, les embeddings et le retrieval.
-- **Confidentialité** : architecture locale conçue pour éviter que les données quittent l’infrastructure.
-
-`Python` `LangChain` `ChromaDB` `Ollama` `Pytest`
-
----
-
-## ⚡ Current Mission
+## GitHub
 
 <div align="center">
 
-### 🛰️ AI Engineering & Cloud Security — Autonomous Agents for AWS Audit Monitoring
-
-`IN PROGRESS`
-
-</div>
-
-Conception et déploiement d’agents IA autonomes et sécurisés, appliqués à l’analyse des logs d’audit AWS CloudTrail. Le projet combine **IA générative**, **AIOps** et **sécurité applicative** afin de transformer les événements d’audit en signaux exploitables pour la supervision et le suivi de conformité.
-
-### 🎯 Objectifs
-
-- Collecter, structurer et analyser les événements AWS CloudTrail.
-- Mettre en place une observation multi-région des activités d’audit.
-- Contrôler le chiffrement, l’intégrité des fichiers de logs et les politiques d’accès aux buckets S3.
-- Concevoir des agents IA capables d’inspecter les événements et d’identifier des anomalies ou dérives de sécurité.
-- Faciliter le suivi des contrôles de conformité, notamment SOC 2, sans prétendre à une certification ou conformité déjà obtenue.
-
-### 🧩 Briques d’architecture
-
-| Brique | Rôle |
-|---|---|
-| **AWS CloudTrail** | Collecte des événements d’audit et traçabilité des activités AWS |
-| **S3 Audit Logging** | Stockage, protection et gouvernance des journaux d’audit |
-| **Multi-region logging** | Couverture des événements d’audit sur plusieurs régions AWS |
-| **Log integrity & encryption** | Contrôle de l’intégrité des fichiers et protection des journaux |
-| **S3 access policies** | Application du moindre privilège et contrôle des accès aux buckets |
-| **AI agents** | Inspection des événements, détection d’anomalies et analyse assistée |
-| **MCP / Function Calling** | Accès structuré des agents aux outils, données et actions autorisées |
-| **AIOps** | Transformation des événements techniques en signaux opérationnels exploitables |
-
-### 🛠️ Stack de la mission
-
-`Generative AI` · `LLM & Transformers` · `RAG` · `Agents IA & Function Calling` · `MCP` · `LoRA / Fine-Tuning` · `Prompt Injection Safety` · `Sécurité Web & APIs` · `AWS CloudTrail` · `S3 Audit Logging` · `AIOps` · `Agile`
-
-### 📌 Statut
-
-**In Progress** — le projet porte actuellement sur la conception de l’architecture d’observation, la structuration des événements CloudTrail et la mise en place d’agents d’analyse. Les capacités de détection, d’automatisation et de reporting seront précisées au fur et à mesure de l’avancement du projet.
-
----
-
-## 🛡️ AI Engineering & Security
-
-Je considère la sécurité comme une contrainte d’architecture, et non comme une couche ajoutée après coup.
-
-### Principes appliqués
-
-- **Least privilege** : chaque agent, service ou intégration ne reçoit que les permissions strictement nécessaires.
-- **Sandboxing** : isolation des exécutions d’outils et limitation de la surface d’action des agents.
-- **Human-in-the-loop** : validation humaine pour les actions sensibles, irréversibles ou à fort impact.
-- **Defense in depth** : un filtre de prompt ne remplace pas une architecture sécurisée, des permissions restreintes et une validation des entrées.
-- **Secrets management** : protection des clés API, tokens et identifiants, avec une attention particulière aux fuites dans les logs, dépôts ou variables d’environnement.
-- **API & webhook security** : authentification, contrôle des accès, validation des payloads et sécurisation des intégrations externes.
-
-### Limites des systèmes LLM
-
-- Le RAG réduit les hallucinations, mais ne les supprime pas : une récupération de contexte incorrecte peut produire une réponse fausse présentée avec assurance.
-- Un agent doit disposer de conditions d’arrêt claires afin d’éviter les boucles infinies et les actions répétées.
-- Le Function Calling ne rend pas un modèle fiable : il doit être accompagné de validation des entrées, de permissions limitées et de traçabilité.
-- MCP standardise l’accès des agents aux outils et sources de données, mais ne remplace pas une politique de sécurité, une gestion des identités et un contrôle des autorisations.
-- Le fine-tuning ou LoRA peut adapter un modèle à un domaine, tandis que le RAG est souvent plus adapté pour injecter des connaissances récentes, privées ou évolutives.
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=TatangF&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=38BDF8&text_color=C9D1D9" alt="GitHub stats de TatangF" />
-
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=TatangF&hide_border=true&background=0D1117&stroke=7C3AED&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub streak de TatangF" />
+[![GitHub followers](https://img.shields.io/github/followers/TatangF?style=flat-square&label=Followers&logo=github)](https://github.com/TatangF)
+[![Public repositories](https://img.shields.io/badge/dynamic/json?style=flat-square&label=Public%20repos&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FTatangF&logo=github)](https://github.com/TatangF?tab=repositories)
 
 </div>
 
 ---
 
-## 🔭 Current Focus
+## Contact
 
-- Architecture d’agents IA pour l’analyse d’événements AWS CloudTrail.
-- Sécurité des agents : permissions, sandboxing, validation humaine et prévention du prompt injection.
-- Industrialisation LLMOps : observabilité, évaluation, résilience et contrôle des coûts.
-- Approfondissement de Kubernetes, des architectures cloud-native et des pratiques DevSecOps.
-- Étude de LoRA, fine-tuning et sélection raisonnée entre prompting, RAG et adaptation de modèle.
-
----
-
-## 📫 Contact & Professional Links
-
-- **GitHub** : [TatangF](https://github.com/TatangF)
-- **LinkedIn** : [LinkedIn ](https://www.linkedin.com/in/ferol-tatang/)
-- **Email professionnel** : tatang.ferol@yahoo.fr
-
-</div>
+- GitHub : [TatangF](https://github.com/TatangF)
+- Site : [Ferol-Portfolio](https://portfolio-ferol-tatang.up.railway.app/#contact)
+- LinkedIn : [LinkedIn ](https://www.linkedin.com/in/ferol-tatang/)
+- Email : tatang.ferol@yahoo.fr
